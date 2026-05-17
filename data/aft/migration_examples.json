@@ -1,0 +1,90 @@
+{
+  "version": "0.1",
+  "purpose": "Legacy-to-canonical compatibility mapping examples",
+  "examples": [
+    {
+      "legacy_term": "Upper Chest",
+      "canonical_term": "Horizontal Push Variation",
+      "movement_pattern": "Horizontal Push",
+      "performance_attribute": "Muscular Endurance",
+      "migration_status": "ready"
+    },
+    {
+      "legacy_term": "Lower Chest Burnout",
+      "canonical_term": "Muscular Endurance Push Variation",
+      "movement_pattern": "Horizontal Push",
+      "performance_attribute": "Muscular Endurance",
+      "migration_status": "ready"
+    },
+    {
+      "legacy_term": "Peak Biceps",
+      "canonical_term": "Elbow Flexion Pull Variation",
+      "movement_pattern": "Horizontal Pull",
+      "performance_attribute": "Grip Strength",
+      "migration_status": "ready"
+    },
+    {
+      "legacy_term": "Long Head Biceps",
+      "canonical_term": "Supinated Pull Variation",
+      "movement_pattern": "Horizontal Pull",
+      "performance_attribute": "Max Strength",
+      "migration_status": "ready"
+    },
+    {
+      "legacy_term": "Triceps Long Head Focus",
+      "canonical_term": "Elbow Extension Push Variation",
+      "movement_pattern": "Horizontal Push",
+      "performance_attribute": "Muscular Endurance",
+      "migration_status": "ready"
+    },
+    {
+      "legacy_term": "Shoulder Burn",
+      "canonical_term": "Vertical Push Endurance Variation",
+      "movement_pattern": "Vertical Push",
+      "performance_attribute": "Muscular Endurance",
+      "migration_status": "review_required"
+    },
+    {
+      "legacy_term": "Explosive",
+      "canonical_term": "Power and Sprint Development",
+      "movement_pattern": "Power Development",
+      "performance_attribute": "Explosive Power",
+      "migration_status": "review_required"
+    },
+    {
+      "legacy_term": "Core",
+      "canonical_term": "Trunk Stability Training",
+      "movement_pattern": "Bracing",
+      "performance_attribute": "Core Stability",
+      "migration_status": "review_required"
+    },
+    {
+      "legacy_term": "Abs",
+      "canonical_term": "Bracing Endurance Variation",
+      "movement_pattern": "Bracing",
+      "performance_attribute": "Muscular Endurance",
+      "migration_status": "ready"
+    },
+    {
+      "legacy_term": "Back Day",
+      "canonical_term": "Pull and Hinge Session",
+      "movement_pattern": "Horizontal Pull",
+      "performance_attribute": "Max Strength",
+      "migration_status": "review_required"
+    },
+    {
+      "legacy_term": "Dips",
+      "canonical_term": "Dip",
+      "movement_pattern": "Horizontal Push",
+      "performance_attribute": "Muscular Endurance",
+      "migration_status": "ready"
+    },
+    {
+      "legacy_term": "Inner Chest",
+      "canonical_term": "Narrow-Base Push Variation",
+      "movement_pattern": "Horizontal Push",
+      "performance_attribute": "Muscular Endurance",
+      "migration_status": "ready"
+    }
+  ]
+}

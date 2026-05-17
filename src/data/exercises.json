@@ -1,0 +1,2099 @@
+[
+  {
+    "id": "trap-bar-deadlift",
+    "canonical_name": "Trap Bar Deadlift",
+    "exercise_category": "Deadlift Variation",
+    "movement_pattern": [
+      "Hip Hinge"
+    ],
+    "performance_attributes": [
+      "Max Strength",
+      "Grip Strength"
+    ],
+    "aft_events": [
+      "MDL",
+      "SDC"
+    ],
+    "equipment": [
+      "Trap Bar"
+    ],
+    "difficulty": "Intermediate",
+    "description": "Primary lower body strength exercise supporting loaded pulls and carries."
+  },
+  {
+    "id": "barbell-deadlift",
+    "canonical_name": "Barbell Deadlift",
+    "exercise_category": "Deadlift Variation",
+    "movement_pattern": [
+      "Hip Hinge"
+    ],
+    "performance_attributes": [
+      "Max Strength"
+    ],
+    "aft_events": [
+      "MDL"
+    ],
+    "equipment": [
+      "Barbell"
+    ],
+    "difficulty": "Intermediate",
+    "description": "Builds absolute pulling strength for the deadlift event."
+  },
+  {
+    "id": "sumo-deadlift",
+    "canonical_name": "Sumo Deadlift",
+    "exercise_category": "Deadlift Variation",
+    "movement_pattern": [
+      "Hip Hinge"
+    ],
+    "performance_attributes": [
+      "Max Strength",
+      "Hip Strength"
+    ],
+    "aft_events": [
+      "MDL"
+    ],
+    "equipment": [
+      "Barbell"
+    ],
+    "difficulty": "Intermediate",
+    "description": "Reinforces hip-driven pull mechanics and wide-stance force output."
+  },
+  {
+    "id": "romanian-deadlift",
+    "canonical_name": "Romanian Deadlift",
+    "exercise_category": "Posterior Chain Strength",
+    "movement_pattern": [
+      "Hip Hinge"
+    ],
+    "performance_attributes": [
+      "Posterior Chain Endurance",
+      "Max Strength"
+    ],
+    "aft_events": [
+      "MDL"
+    ],
+    "equipment": [
+      "Barbell"
+    ],
+    "difficulty": "Intermediate",
+    "description": "Improves hinge control and hamstring loading for deadlift consistency."
+  },
+  {
+    "id": "single-leg-romanian-deadlift",
+    "canonical_name": "Single-Leg Romanian Deadlift",
+    "exercise_category": "Unilateral Posterior Chain",
+    "movement_pattern": [
+      "Hip Hinge",
+      "Single-Leg Balance"
+    ],
+    "performance_attributes": [
+      "Balance",
+      "Posterior Chain Endurance"
+    ],
+    "aft_events": [
+      "SDC",
+      "2MR"
+    ],
+    "equipment": [
+      "Dumbbells",
+      "Bodyweight"
+    ],
+    "difficulty": "Beginner",
+    "description": "Develops single-leg stability and posterior chain control."
+  },
+  {
+    "id": "kettlebell-deadlift",
+    "canonical_name": "Kettlebell Deadlift",
+    "exercise_category": "Deadlift Variation",
+    "movement_pattern": [
+      "Hip Hinge"
+    ],
+    "performance_attributes": [
+      "Max Strength",
+      "Grip Strength"
+    ],
+    "aft_events": [
+      "MDL"
+    ],
+    "equipment": [
+      "Kettlebell"
+    ],
+    "difficulty": "Beginner",
+    "description": "Field-friendly deadlift pattern for hinge strength."
+  },
+  {
+    "id": "dumbbell-deadlift",
+    "canonical_name": "Dumbbell Deadlift",
+    "exercise_category": "Deadlift Variation",
+    "movement_pattern": [
+      "Hip Hinge"
+    ],
+    "performance_attributes": [
+      "Max Strength",
+      "Grip Strength"
+    ],
+    "aft_events": [
+      "MDL"
+    ],
+    "equipment": [
+      "Dumbbells"
+    ],
+    "difficulty": "Beginner",
+    "description": "Accessible deadlift variation with limited equipment."
+  },
+  {
+    "id": "rack-pull",
+    "canonical_name": "Rack Pull",
+    "exercise_category": "Deadlift Variation",
+    "movement_pattern": [
+      "Hip Hinge"
+    ],
+    "performance_attributes": [
+      "Max Strength",
+      "Grip Strength"
+    ],
+    "aft_events": [
+      "MDL"
+    ],
+    "equipment": [
+      "Barbell",
+      "Rack"
+    ],
+    "difficulty": "Intermediate",
+    "description": "Partial-range pulling movement to overload lockout strength."
+  },
+  {
+    "id": "deficit-deadlift",
+    "canonical_name": "Deficit Deadlift",
+    "exercise_category": "Deadlift Variation",
+    "movement_pattern": [
+      "Hip Hinge"
+    ],
+    "performance_attributes": [
+      "Max Strength"
+    ],
+    "aft_events": [
+      "MDL"
+    ],
+    "equipment": [
+      "Barbell"
+    ],
+    "difficulty": "Advanced",
+    "description": "Extended range pull to improve start position strength."
+  },
+  {
+    "id": "block-pull",
+    "canonical_name": "Block Pull",
+    "exercise_category": "Deadlift Variation",
+    "movement_pattern": [
+      "Hip Hinge"
+    ],
+    "performance_attributes": [
+      "Max Strength"
+    ],
+    "aft_events": [
+      "MDL"
+    ],
+    "equipment": [
+      "Barbell",
+      "Blocks"
+    ],
+    "difficulty": "Intermediate",
+    "description": "Elevated deadlift setup for heavy posterior chain loading."
+  },
+  {
+    "id": "front-squat",
+    "canonical_name": "Front Squat",
+    "exercise_category": "Squat Variation",
+    "movement_pattern": [
+      "Squat"
+    ],
+    "performance_attributes": [
+      "Lower Body Strength",
+      "Core Stability"
+    ],
+    "aft_events": [
+      "MDL",
+      "SDC"
+    ],
+    "equipment": [
+      "Barbell"
+    ],
+    "difficulty": "Intermediate",
+    "description": "Builds leg strength and upright trunk bracing."
+  },
+  {
+    "id": "back-squat",
+    "canonical_name": "Back Squat",
+    "exercise_category": "Squat Variation",
+    "movement_pattern": [
+      "Squat"
+    ],
+    "performance_attributes": [
+      "Lower Body Strength"
+    ],
+    "aft_events": [
+      "MDL",
+      "SDC"
+    ],
+    "equipment": [
+      "Barbell"
+    ],
+    "difficulty": "Intermediate",
+    "description": "Core lower-body strength builder for force production."
+  },
+  {
+    "id": "goblet-squat",
+    "canonical_name": "Goblet Squat",
+    "exercise_category": "Squat Variation",
+    "movement_pattern": [
+      "Squat"
+    ],
+    "performance_attributes": [
+      "Lower Body Strength",
+      "Core Stability"
+    ],
+    "aft_events": [
+      "SDC",
+      "2MR"
+    ],
+    "equipment": [
+      "Kettlebell",
+      "Dumbbells"
+    ],
+    "difficulty": "Beginner",
+    "description": "Simple squat option for limited equipment environments."
+  },
+  {
+    "id": "split-squat",
+    "canonical_name": "Split Squat",
+    "exercise_category": "Unilateral Lower Body",
+    "movement_pattern": [
+      "Lunge"
+    ],
+    "performance_attributes": [
+      "Leg Endurance",
+      "Balance"
+    ],
+    "aft_events": [
+      "SDC",
+      "2MR"
+    ],
+    "equipment": [
+      "Bodyweight",
+      "Dumbbells"
+    ],
+    "difficulty": "Beginner",
+    "description": "Improves unilateral leg control and work capacity."
+  },
+  {
+    "id": "bulgarian-split-squat",
+    "canonical_name": "Bulgarian Split Squat",
+    "exercise_category": "Unilateral Lower Body",
+    "movement_pattern": [
+      "Lunge"
+    ],
+    "performance_attributes": [
+      "Leg Endurance",
+      "Lower Body Strength"
+    ],
+    "aft_events": [
+      "SDC",
+      "2MR"
+    ],
+    "equipment": [
+      "Bench",
+      "Dumbbells",
+      "Bodyweight"
+    ],
+    "difficulty": "Intermediate",
+    "description": "Increases unilateral leg strength and stride resilience."
+  },
+  {
+    "id": "walking-lunge",
+    "canonical_name": "Walking Lunge",
+    "exercise_category": "Unilateral Lower Body",
+    "movement_pattern": [
+      "Lunge",
+      "Locomotion"
+    ],
+    "performance_attributes": [
+      "Leg Endurance",
+      "Work Capacity"
+    ],
+    "aft_events": [
+      "SDC",
+      "2MR"
+    ],
+    "equipment": [
+      "Bodyweight",
+      "Dumbbells"
+    ],
+    "difficulty": "Beginner",
+    "description": "Builds continuous lower-body endurance and gait strength."
+  },
+  {
+    "id": "reverse-lunge",
+    "canonical_name": "Reverse Lunge",
+    "exercise_category": "Unilateral Lower Body",
+    "movement_pattern": [
+      "Lunge"
+    ],
+    "performance_attributes": [
+      "Balance",
+      "Leg Endurance"
+    ],
+    "aft_events": [
+      "SDC",
+      "2MR"
+    ],
+    "equipment": [
+      "Bodyweight",
+      "Dumbbells"
+    ],
+    "difficulty": "Beginner",
+    "description": "Lower-impact unilateral training for field and gym use."
+  },
+  {
+    "id": "step-up",
+    "canonical_name": "Step-Up",
+    "exercise_category": "Unilateral Lower Body",
+    "movement_pattern": [
+      "Step-Up"
+    ],
+    "performance_attributes": [
+      "Leg Endurance",
+      "Balance"
+    ],
+    "aft_events": [
+      "SDC",
+      "2MR"
+    ],
+    "equipment": [
+      "Bench",
+      "Bodyweight",
+      "Dumbbells"
+    ],
+    "difficulty": "Beginner",
+    "description": "Directly supports stepping and loaded movement patterns."
+  },
+  {
+    "id": "weighted-step-up",
+    "canonical_name": "Weighted Step-Up",
+    "exercise_category": "Unilateral Lower Body",
+    "movement_pattern": [
+      "Step-Up"
+    ],
+    "performance_attributes": [
+      "Lower Body Strength",
+      "Leg Endurance"
+    ],
+    "aft_events": [
+      "SDC",
+      "2MR"
+    ],
+    "equipment": [
+      "Bench",
+      "Dumbbells"
+    ],
+    "difficulty": "Intermediate",
+    "description": "Adds load to step-up pattern for stronger carryover."
+  },
+  {
+    "id": "jump-squat",
+    "canonical_name": "Jump Squat",
+    "exercise_category": "Power Development",
+    "movement_pattern": [
+      "Squat",
+      "Triple Extension"
+    ],
+    "performance_attributes": [
+      "Explosive Power"
+    ],
+    "aft_events": [
+      "SPT",
+      "SDC"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ],
+    "difficulty": "Beginner",
+    "description": "Builds fast force production from lower body."
+  },
+  {
+    "id": "hand-release-push-up",
+    "canonical_name": "Hand-Release Push-Up",
+    "exercise_category": "Push-Up Variation",
+    "movement_pattern": [
+      "Horizontal Push"
+    ],
+    "performance_attributes": [
+      "Muscular Endurance",
+      "Upper Body Strength"
+    ],
+    "aft_events": [
+      "HRP"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ],
+    "difficulty": "Beginner",
+    "description": "Event-specific push-up pattern for test readiness."
+  },
+  {
+    "id": "standard-push-up",
+    "canonical_name": "Standard Push-Up",
+    "exercise_category": "Push-Up Variation",
+    "movement_pattern": [
+      "Horizontal Push"
+    ],
+    "performance_attributes": [
+      "Muscular Endurance"
+    ],
+    "aft_events": [
+      "HRP"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ],
+    "difficulty": "Beginner",
+    "description": "Baseline pressing endurance exercise for field PT."
+  },
+  {
+    "id": "incline-push-up",
+    "canonical_name": "Incline Push-Up",
+    "exercise_category": "Push-Up Variation",
+    "movement_pattern": [
+      "Horizontal Push"
+    ],
+    "performance_attributes": [
+      "Muscular Endurance"
+    ],
+    "aft_events": [
+      "HRP"
+    ],
+    "equipment": [
+      "Bench",
+      "Bodyweight"
+    ],
+    "difficulty": "Beginner",
+    "description": "Regression option for higher quality pressing volume."
+  },
+  {
+    "id": "decline-push-up",
+    "canonical_name": "Decline Push-Up",
+    "exercise_category": "Push-Up Variation",
+    "movement_pattern": [
+      "Horizontal Push"
+    ],
+    "performance_attributes": [
+      "Upper Body Strength"
+    ],
+    "aft_events": [
+      "HRP"
+    ],
+    "equipment": [
+      "Bench",
+      "Bodyweight"
+    ],
+    "difficulty": "Intermediate",
+    "description": "Progression option to increase push-up difficulty."
+  },
+  {
+    "id": "close-grip-push-up",
+    "canonical_name": "Close-Grip Push-Up",
+    "exercise_category": "Push-Up Variation",
+    "movement_pattern": [
+      "Horizontal Push"
+    ],
+    "performance_attributes": [
+      "Triceps Strength",
+      "Muscular Endurance"
+    ],
+    "aft_events": [
+      "HRP"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ],
+    "difficulty": "Intermediate",
+    "description": "Targets lockout strength and pressing endurance."
+  },
+  {
+    "id": "pause-push-up",
+    "canonical_name": "Pause Push-Up",
+    "exercise_category": "Push-Up Variation",
+    "movement_pattern": [
+      "Horizontal Push"
+    ],
+    "performance_attributes": [
+      "Upper Body Strength",
+      "Core Stability"
+    ],
+    "aft_events": [
+      "HRP"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ],
+    "difficulty": "Intermediate",
+    "description": "Adds control and position strength in the bottom phase."
+  },
+  {
+    "id": "close-grip-bench-press",
+    "canonical_name": "Close-Grip Bench Press",
+    "exercise_category": "Pressing Strength",
+    "movement_pattern": [
+      "Horizontal Push"
+    ],
+    "performance_attributes": [
+      "Upper Body Strength",
+      "Triceps Strength"
+    ],
+    "aft_events": [
+      "HRP"
+    ],
+    "equipment": [
+      "Barbell",
+      "Bench"
+    ],
+    "difficulty": "Intermediate",
+    "description": "Develops pressing strength supporting repeated HRP reps."
+  },
+  {
+    "id": "barbell-bench-press",
+    "canonical_name": "Barbell Bench Press",
+    "exercise_category": "Pressing Strength",
+    "movement_pattern": [
+      "Horizontal Push"
+    ],
+    "performance_attributes": [
+      "Upper Body Strength"
+    ],
+    "aft_events": [
+      "HRP"
+    ],
+    "equipment": [
+      "Barbell",
+      "Bench"
+    ],
+    "difficulty": "Intermediate",
+    "description": "Classic compound press to improve force output."
+  },
+  {
+    "id": "dumbbell-floor-press",
+    "canonical_name": "Dumbbell Floor Press",
+    "exercise_category": "Pressing Strength",
+    "movement_pattern": [
+      "Horizontal Push"
+    ],
+    "performance_attributes": [
+      "Upper Body Strength"
+    ],
+    "aft_events": [
+      "HRP"
+    ],
+    "equipment": [
+      "Dumbbells"
+    ],
+    "difficulty": "Beginner",
+    "description": "Field-usable pressing variation without bench access."
+  },
+  {
+    "id": "dip",
+    "canonical_name": "Dip",
+    "exercise_category": "Pressing Strength",
+    "movement_pattern": [
+      "Vertical Push"
+    ],
+    "performance_attributes": [
+      "Upper Body Strength",
+      "Triceps Strength"
+    ],
+    "aft_events": [
+      "HRP"
+    ],
+    "equipment": [
+      "Dip Bars",
+      "Bodyweight"
+    ],
+    "difficulty": "Intermediate",
+    "description": "Bodyweight pressing progression for upper-body strength."
+  },
+  {
+    "id": "medicine-ball-backward-throw",
+    "canonical_name": "Medicine Ball Backward Throw",
+    "exercise_category": "Throwing Power",
+    "movement_pattern": [
+      "Hip Hinge",
+      "Triple Extension"
+    ],
+    "performance_attributes": [
+      "Explosive Power"
+    ],
+    "aft_events": [
+      "SPT"
+    ],
+    "equipment": [
+      "Medicine Ball"
+    ],
+    "difficulty": "Beginner",
+    "description": "Develops projection mechanics for standing power throw."
+  },
+  {
+    "id": "medicine-ball-chest-pass",
+    "canonical_name": "Medicine Ball Chest Pass",
+    "exercise_category": "Throwing Power",
+    "movement_pattern": [
+      "Horizontal Push"
+    ],
+    "performance_attributes": [
+      "Explosive Power"
+    ],
+    "aft_events": [
+      "SPT",
+      "HRP"
+    ],
+    "equipment": [
+      "Medicine Ball"
+    ],
+    "difficulty": "Beginner",
+    "description": "Trains upper-body power transfer into ballistic throws."
+  },
+  {
+    "id": "medicine-ball-scoop-toss",
+    "canonical_name": "Medicine Ball Scoop Toss",
+    "exercise_category": "Throwing Power",
+    "movement_pattern": [
+      "Hip Hinge",
+      "Triple Extension"
+    ],
+    "performance_attributes": [
+      "Explosive Power"
+    ],
+    "aft_events": [
+      "SPT"
+    ],
+    "equipment": [
+      "Medicine Ball"
+    ],
+    "difficulty": "Beginner",
+    "description": "Builds hip-to-hand sequencing for throw distance."
+  },
+  {
+    "id": "kettlebell-swing",
+    "canonical_name": "Kettlebell Swing",
+    "exercise_category": "Power Hinge",
+    "movement_pattern": [
+      "Hip Hinge"
+    ],
+    "performance_attributes": [
+      "Explosive Power",
+      "Posterior Chain Endurance"
+    ],
+    "aft_events": [
+      "SPT",
+      "SDC"
+    ],
+    "equipment": [
+      "Kettlebell"
+    ],
+    "difficulty": "Intermediate",
+    "description": "Repeating explosive hinge pattern for power endurance."
+  },
+  {
+    "id": "broad-jump",
+    "canonical_name": "Broad Jump",
+    "exercise_category": "Power Development",
+    "movement_pattern": [
+      "Triple Extension"
+    ],
+    "performance_attributes": [
+      "Explosive Power"
+    ],
+    "aft_events": [
+      "SPT",
+      "SDC"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ],
+    "difficulty": "Beginner",
+    "description": "Simple field drill for horizontal power development."
+  },
+  {
+    "id": "box-jump",
+    "canonical_name": "Box Jump",
+    "exercise_category": "Power Development",
+    "movement_pattern": [
+      "Triple Extension"
+    ],
+    "performance_attributes": [
+      "Explosive Power"
+    ],
+    "aft_events": [
+      "SPT",
+      "SDC"
+    ],
+    "equipment": [
+      "Box"
+    ],
+    "difficulty": "Intermediate",
+    "description": "Controlled plyometric option for explosive intent."
+  },
+  {
+    "id": "jump-shrug",
+    "canonical_name": "Jump Shrug",
+    "exercise_category": "Power Development",
+    "movement_pattern": [
+      "Hip Hinge",
+      "Triple Extension"
+    ],
+    "performance_attributes": [
+      "Explosive Power"
+    ],
+    "aft_events": [
+      "SPT"
+    ],
+    "equipment": [
+      "Barbell"
+    ],
+    "difficulty": "Intermediate",
+    "description": "Reinforces violent extension timing and drive."
+  },
+  {
+    "id": "hang-power-clean",
+    "canonical_name": "Hang Power Clean",
+    "exercise_category": "Power Development",
+    "movement_pattern": [
+      "Hip Hinge",
+      "Triple Extension"
+    ],
+    "performance_attributes": [
+      "Explosive Power",
+      "Coordination"
+    ],
+    "aft_events": [
+      "SPT",
+      "SDC"
+    ],
+    "equipment": [
+      "Barbell"
+    ],
+    "difficulty": "Advanced",
+    "description": "Advanced compound power lift for rapid force production."
+  },
+  {
+    "id": "band-broad-jump",
+    "canonical_name": "Band Broad Jump",
+    "exercise_category": "Power Development",
+    "movement_pattern": [
+      "Triple Extension"
+    ],
+    "performance_attributes": [
+      "Explosive Power"
+    ],
+    "aft_events": [
+      "SPT"
+    ],
+    "equipment": [
+      "Resistance Band"
+    ],
+    "difficulty": "Intermediate",
+    "description": "Resisted jump drill to improve takeoff force."
+  },
+  {
+    "id": "overhead-backward-toss",
+    "canonical_name": "Overhead Backward Toss",
+    "exercise_category": "Throwing Power",
+    "movement_pattern": [
+      "Triple Extension"
+    ],
+    "performance_attributes": [
+      "Explosive Power"
+    ],
+    "aft_events": [
+      "SPT"
+    ],
+    "equipment": [
+      "Medicine Ball"
+    ],
+    "difficulty": "Beginner",
+    "description": "Event-similar overhead throw pattern with simple setup."
+  },
+  {
+    "id": "sled-push",
+    "canonical_name": "Sled Push",
+    "exercise_category": "Sled Work",
+    "movement_pattern": [
+      "Locomotion"
+    ],
+    "performance_attributes": [
+      "Anaerobic Power",
+      "Lower Body Power"
+    ],
+    "aft_events": [
+      "SDC"
+    ],
+    "equipment": [
+      "Sled"
+    ],
+    "difficulty": "Intermediate",
+    "description": "Specific conditioning for sprint-drag-carry acceleration."
+  },
+  {
+    "id": "backward-sled-drag",
+    "canonical_name": "Backward Sled Drag",
+    "exercise_category": "Sled Work",
+    "movement_pattern": [
+      "Locomotion"
+    ],
+    "performance_attributes": [
+      "Anaerobic Power",
+      "Leg Endurance"
+    ],
+    "aft_events": [
+      "SDC"
+    ],
+    "equipment": [
+      "Sled"
+    ],
+    "difficulty": "Intermediate",
+    "description": "Directly supports backward drag segment performance."
+  },
+  {
+    "id": "lateral-shuffle",
+    "canonical_name": "Lateral Shuffle",
+    "exercise_category": "Agility Conditioning",
+    "movement_pattern": [
+      "Locomotion",
+      "Change of Direction"
+    ],
+    "performance_attributes": [
+      "Agility",
+      "Anaerobic Power"
+    ],
+    "aft_events": [
+      "SDC"
+    ],
+    "equipment": [
+      "Cones",
+      "Bodyweight"
+    ],
+    "difficulty": "Beginner",
+    "description": "Improves lateral movement speed and foot control."
+  },
+  {
+    "id": "shuttle-run-25m",
+    "canonical_name": "25m Shuttle Run",
+    "exercise_category": "Agility Conditioning",
+    "movement_pattern": [
+      "Locomotion",
+      "Change of Direction"
+    ],
+    "performance_attributes": [
+      "Anaerobic Power",
+      "Agility"
+    ],
+    "aft_events": [
+      "SDC"
+    ],
+    "equipment": [
+      "Cones"
+    ],
+    "difficulty": "Beginner",
+    "description": "Builds acceleration and directional transitions for SDC."
+  },
+  {
+    "id": "high-knee-sprint",
+    "canonical_name": "High-Knee Sprint",
+    "exercise_category": "Sprint Mechanics",
+    "movement_pattern": [
+      "Locomotion"
+    ],
+    "performance_attributes": [
+      "Anaerobic Power",
+      "Coordination"
+    ],
+    "aft_events": [
+      "SDC",
+      "2MR"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ],
+    "difficulty": "Beginner",
+    "description": "Reinforces sprint mechanics and turnover."
+  },
+  {
+    "id": "farmer-carry",
+    "canonical_name": "Farmer Carry",
+    "exercise_category": "Loaded Carry",
+    "movement_pattern": [
+      "Carry",
+      "Gait"
+    ],
+    "performance_attributes": [
+      "Grip Strength",
+      "Work Capacity"
+    ],
+    "aft_events": [
+      "MDL",
+      "SDC"
+    ],
+    "equipment": [
+      "Dumbbells",
+      "Kettlebells"
+    ],
+    "difficulty": "Beginner",
+    "description": "Improves grip and trunk stiffness under movement."
+  },
+  {
+    "id": "single-arm-farmer-carry",
+    "canonical_name": "Single-Arm Farmer Carry",
+    "exercise_category": "Loaded Carry",
+    "movement_pattern": [
+      "Carry",
+      "Anti-Lateral Flexion"
+    ],
+    "performance_attributes": [
+      "Grip Strength",
+      "Core Stability"
+    ],
+    "aft_events": [
+      "SDC",
+      "PLK"
+    ],
+    "equipment": [
+      "Dumbbells",
+      "Kettlebells"
+    ],
+    "difficulty": "Beginner",
+    "description": "Unilateral carry improving grip and anti-tilt endurance."
+  },
+  {
+    "id": "sandbag-carry",
+    "canonical_name": "Sandbag Carry",
+    "exercise_category": "Loaded Carry",
+    "movement_pattern": [
+      "Carry",
+      "Gait"
+    ],
+    "performance_attributes": [
+      "Work Capacity",
+      "Core Stability"
+    ],
+    "aft_events": [
+      "SDC",
+      "2MR"
+    ],
+    "equipment": [
+      "Sandbag"
+    ],
+    "difficulty": "Beginner",
+    "description": "Field-expedient carry pattern using odd-object load."
+  },
+  {
+    "id": "ruck-carry",
+    "canonical_name": "Ruck Carry",
+    "exercise_category": "Loaded Carry",
+    "movement_pattern": [
+      "Carry",
+      "Locomotion"
+    ],
+    "performance_attributes": [
+      "Work Capacity",
+      "Aerobic Capacity"
+    ],
+    "aft_events": [
+      "2MR",
+      "SDC"
+    ],
+    "equipment": [
+      "Ruck"
+    ],
+    "difficulty": "Beginner",
+    "description": "Operational carry option for military-specific conditioning."
+  },
+  {
+    "id": "bear-crawl",
+    "canonical_name": "Bear Crawl",
+    "exercise_category": "Ground Locomotion",
+    "movement_pattern": [
+      "Locomotion",
+      "Crawl"
+    ],
+    "performance_attributes": [
+      "Core Stability",
+      "Work Capacity"
+    ],
+    "aft_events": [
+      "SDC",
+      "PLK"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ],
+    "difficulty": "Beginner",
+    "description": "Total-body locomotion drill for field environments."
+  },
+  {
+    "id": "plank",
+    "canonical_name": "Plank",
+    "exercise_category": "Core Stability",
+    "movement_pattern": [
+      "Anti-Extension"
+    ],
+    "performance_attributes": [
+      "Core Endurance",
+      "Postural Control"
+    ],
+    "aft_events": [
+      "PLK"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ],
+    "difficulty": "Beginner",
+    "description": "Directly trains plank event position endurance."
+  },
+  {
+    "id": "side-plank",
+    "canonical_name": "Side Plank",
+    "exercise_category": "Core Stability",
+    "movement_pattern": [
+      "Anti-Lateral Flexion"
+    ],
+    "performance_attributes": [
+      "Core Endurance",
+      "Trunk Stability"
+    ],
+    "aft_events": [
+      "PLK",
+      "SDC"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ],
+    "difficulty": "Beginner",
+    "description": "Builds lateral trunk endurance and pelvic control."
+  },
+  {
+    "id": "dead-bug",
+    "canonical_name": "Dead Bug",
+    "exercise_category": "Core Control",
+    "movement_pattern": [
+      "Anti-Extension"
+    ],
+    "performance_attributes": [
+      "Core Stability",
+      "Motor Control"
+    ],
+    "aft_events": [
+      "PLK"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ],
+    "difficulty": "Beginner",
+    "description": "Improves trunk bracing and limb coordination."
+  },
+  {
+    "id": "bird-dog",
+    "canonical_name": "Bird Dog",
+    "exercise_category": "Core Control",
+    "movement_pattern": [
+      "Anti-Rotation"
+    ],
+    "performance_attributes": [
+      "Core Stability",
+      "Motor Control"
+    ],
+    "aft_events": [
+      "PLK"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ],
+    "difficulty": "Beginner",
+    "description": "Low-load trunk stability exercise for daily use."
+  },
+  {
+    "id": "hollow-body-hold",
+    "canonical_name": "Hollow Body Hold",
+    "exercise_category": "Core Stability",
+    "movement_pattern": [
+      "Anti-Extension"
+    ],
+    "performance_attributes": [
+      "Core Endurance"
+    ],
+    "aft_events": [
+      "PLK"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ],
+    "difficulty": "Intermediate",
+    "description": "High-tension trunk hold for anterior core endurance."
+  },
+  {
+    "id": "pallof-press",
+    "canonical_name": "Pallof Press",
+    "exercise_category": "Core Stability",
+    "movement_pattern": [
+      "Anti-Rotation"
+    ],
+    "performance_attributes": [
+      "Core Stability",
+      "Postural Control"
+    ],
+    "aft_events": [
+      "PLK",
+      "SDC"
+    ],
+    "equipment": [
+      "Resistance Band",
+      "Cable"
+    ],
+    "difficulty": "Beginner",
+    "description": "Resists trunk rotation to strengthen bracing integrity."
+  },
+  {
+    "id": "ab-wheel-rollout",
+    "canonical_name": "Ab Wheel Rollout",
+    "exercise_category": "Core Strength",
+    "movement_pattern": [
+      "Anti-Extension"
+    ],
+    "performance_attributes": [
+      "Core Strength"
+    ],
+    "aft_events": [
+      "PLK"
+    ],
+    "equipment": [
+      "Ab Wheel"
+    ],
+    "difficulty": "Intermediate",
+    "description": "Dynamic anti-extension strength progression."
+  },
+  {
+    "id": "mountain-climber",
+    "canonical_name": "Mountain Climber",
+    "exercise_category": "Core Conditioning",
+    "movement_pattern": [
+      "Locomotion",
+      "Anti-Extension"
+    ],
+    "performance_attributes": [
+      "Work Capacity",
+      "Core Endurance"
+    ],
+    "aft_events": [
+      "PLK",
+      "SDC"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ],
+    "difficulty": "Beginner",
+    "description": "Bodyweight conditioning drill for trunk and hip drive."
+  },
+  {
+    "id": "v-up",
+    "canonical_name": "V-Up",
+    "exercise_category": "Core Conditioning",
+    "movement_pattern": [
+      "Trunk Flexion"
+    ],
+    "performance_attributes": [
+      "Core Endurance"
+    ],
+    "aft_events": [
+      "PLK"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ],
+    "difficulty": "Beginner",
+    "description": "Dynamic core exercise for trunk endurance."
+  },
+  {
+    "id": "hanging-knee-raise",
+    "canonical_name": "Hanging Knee Raise",
+    "exercise_category": "Core Conditioning",
+    "movement_pattern": [
+      "Hip Flexion"
+    ],
+    "performance_attributes": [
+      "Core Endurance",
+      "Grip Strength"
+    ],
+    "aft_events": [
+      "PLK",
+      "MDL"
+    ],
+    "equipment": [
+      "Pull-Up Bar"
+    ],
+    "difficulty": "Intermediate",
+    "description": "Core and grip challenge with minimal equipment."
+  },
+  {
+    "id": "interval-run-400m",
+    "canonical_name": "400m Interval Run",
+    "exercise_category": "Running Conditioning",
+    "movement_pattern": [
+      "Locomotion"
+    ],
+    "performance_attributes": [
+      "Aerobic Capacity",
+      "Pacing"
+    ],
+    "aft_events": [
+      "2MR"
+    ],
+    "equipment": [
+      "Track"
+    ],
+    "difficulty": "Intermediate",
+    "description": "Improves pace sustainability and speed reserve."
+  },
+  {
+    "id": "tempo-run",
+    "canonical_name": "Tempo Run",
+    "exercise_category": "Running Conditioning",
+    "movement_pattern": [
+      "Locomotion"
+    ],
+    "performance_attributes": [
+      "Aerobic Capacity",
+      "Lactate Threshold"
+    ],
+    "aft_events": [
+      "2MR"
+    ],
+    "equipment": [
+      "Track",
+      "Road"
+    ],
+    "difficulty": "Intermediate",
+    "description": "Builds sustained threshold speed for run performance."
+  },
+  {
+    "id": "easy-run",
+    "canonical_name": "Easy Aerobic Run",
+    "exercise_category": "Running Conditioning",
+    "movement_pattern": [
+      "Locomotion"
+    ],
+    "performance_attributes": [
+      "Aerobic Capacity"
+    ],
+    "aft_events": [
+      "2MR"
+    ],
+    "equipment": [
+      "Track",
+      "Road"
+    ],
+    "difficulty": "Beginner",
+    "description": "Low-intensity aerobic base builder."
+  },
+  {
+    "id": "long-run",
+    "canonical_name": "Long Run",
+    "exercise_category": "Running Conditioning",
+    "movement_pattern": [
+      "Locomotion"
+    ],
+    "performance_attributes": [
+      "Aerobic Capacity",
+      "Mental Endurance"
+    ],
+    "aft_events": [
+      "2MR"
+    ],
+    "equipment": [
+      "Road",
+      "Trail"
+    ],
+    "difficulty": "Beginner",
+    "description": "Increases aerobic durability and pacing tolerance."
+  },
+  {
+    "id": "fartlek-run",
+    "canonical_name": "Fartlek Run",
+    "exercise_category": "Running Conditioning",
+    "movement_pattern": [
+      "Locomotion"
+    ],
+    "performance_attributes": [
+      "Aerobic Capacity",
+      "Anaerobic Power"
+    ],
+    "aft_events": [
+      "2MR",
+      "SDC"
+    ],
+    "equipment": [
+      "Road",
+      "Trail"
+    ],
+    "difficulty": "Intermediate",
+    "description": "Variable-pace run developing speed and endurance."
+  },
+  {
+    "id": "hill-sprint",
+    "canonical_name": "Hill Sprint",
+    "exercise_category": "Running Conditioning",
+    "movement_pattern": [
+      "Locomotion"
+    ],
+    "performance_attributes": [
+      "Anaerobic Power",
+      "Leg Power"
+    ],
+    "aft_events": [
+      "SDC",
+      "2MR"
+    ],
+    "equipment": [
+      "Hill",
+      "Bodyweight"
+    ],
+    "difficulty": "Intermediate",
+    "description": "Builds running power with reduced impact."
+  },
+  {
+    "id": "ruck-run-interval",
+    "canonical_name": "Ruck Run Interval",
+    "exercise_category": "Running Conditioning",
+    "movement_pattern": [
+      "Locomotion",
+      "Carry"
+    ],
+    "performance_attributes": [
+      "Work Capacity",
+      "Aerobic Capacity"
+    ],
+    "aft_events": [
+      "2MR",
+      "SDC"
+    ],
+    "equipment": [
+      "Ruck"
+    ],
+    "difficulty": "Intermediate",
+    "description": "Mission-relevant aerobic and load carriage conditioning."
+  },
+  {
+    "id": "run-walk-interval",
+    "canonical_name": "Run-Walk Interval",
+    "exercise_category": "Running Conditioning",
+    "movement_pattern": [
+      "Locomotion"
+    ],
+    "performance_attributes": [
+      "Aerobic Capacity"
+    ],
+    "aft_events": [
+      "2MR"
+    ],
+    "equipment": [
+      "Road",
+      "Track"
+    ],
+    "difficulty": "Beginner",
+    "description": "Entry-level conditioning progression for 2-mile prep."
+  },
+  {
+    "id": "cadence-run",
+    "canonical_name": "Cadence Run",
+    "exercise_category": "Running Mechanics",
+    "movement_pattern": [
+      "Locomotion"
+    ],
+    "performance_attributes": [
+      "Pacing",
+      "Coordination"
+    ],
+    "aft_events": [
+      "2MR"
+    ],
+    "equipment": [
+      "Track",
+      "Road"
+    ],
+    "difficulty": "Beginner",
+    "description": "Improves stride rhythm and efficiency."
+  },
+  {
+    "id": "strides",
+    "canonical_name": "Strides",
+    "exercise_category": "Running Mechanics",
+    "movement_pattern": [
+      "Locomotion"
+    ],
+    "performance_attributes": [
+      "Running Economy",
+      "Anaerobic Power"
+    ],
+    "aft_events": [
+      "2MR",
+      "SDC"
+    ],
+    "equipment": [
+      "Track",
+      "Road"
+    ],
+    "difficulty": "Beginner",
+    "description": "Short accelerations to refine fast running mechanics."
+  },
+  {
+    "id": "inverted-row",
+    "canonical_name": "Inverted Row",
+    "exercise_category": "Upper Body Pull",
+    "movement_pattern": [
+      "Horizontal Pull"
+    ],
+    "performance_attributes": [
+      "Upper Back Strength",
+      "Grip Strength"
+    ],
+    "aft_events": [
+      "MDL",
+      "SDC"
+    ],
+    "equipment": [
+      "Pull-Up Bar",
+      "Smith Bar"
+    ],
+    "difficulty": "Beginner",
+    "description": "Bodyweight pulling pattern for upper-back endurance."
+  },
+  {
+    "id": "barbell-row",
+    "canonical_name": "Barbell Row",
+    "exercise_category": "Upper Body Pull",
+    "movement_pattern": [
+      "Horizontal Pull"
+    ],
+    "performance_attributes": [
+      "Upper Back Strength",
+      "Grip Strength"
+    ],
+    "aft_events": [
+      "MDL",
+      "SDC"
+    ],
+    "equipment": [
+      "Barbell"
+    ],
+    "difficulty": "Intermediate",
+    "description": "Strengthens upper back and grip for pulling tasks."
+  },
+  {
+    "id": "single-arm-dumbbell-row",
+    "canonical_name": "Single-Arm Dumbbell Row",
+    "exercise_category": "Upper Body Pull",
+    "movement_pattern": [
+      "Horizontal Pull"
+    ],
+    "performance_attributes": [
+      "Upper Back Strength",
+      "Core Stability"
+    ],
+    "aft_events": [
+      "MDL",
+      "SDC"
+    ],
+    "equipment": [
+      "Dumbbells",
+      "Bench"
+    ],
+    "difficulty": "Beginner",
+    "description": "Unilateral pulling option with simple setup."
+  },
+  {
+    "id": "pull-up",
+    "canonical_name": "Pull-Up",
+    "exercise_category": "Upper Body Pull",
+    "movement_pattern": [
+      "Vertical Pull"
+    ],
+    "performance_attributes": [
+      "Upper Back Strength",
+      "Grip Strength"
+    ],
+    "aft_events": [
+      "MDL",
+      "SDC"
+    ],
+    "equipment": [
+      "Pull-Up Bar",
+      "Bodyweight"
+    ],
+    "difficulty": "Intermediate",
+    "description": "Compound pull supporting grip and upper-body strength."
+  },
+  {
+    "id": "chin-up",
+    "canonical_name": "Chin-Up",
+    "exercise_category": "Upper Body Pull",
+    "movement_pattern": [
+      "Vertical Pull"
+    ],
+    "performance_attributes": [
+      "Upper Back Strength",
+      "Grip Strength"
+    ],
+    "aft_events": [
+      "MDL",
+      "SDC"
+    ],
+    "equipment": [
+      "Pull-Up Bar",
+      "Bodyweight"
+    ],
+    "difficulty": "Intermediate",
+    "description": "Bodyweight pulling variation with arm contribution."
+  },
+  {
+    "id": "band-assisted-pull-up",
+    "canonical_name": "Band Assisted Pull-Up",
+    "exercise_category": "Upper Body Pull",
+    "movement_pattern": [
+      "Vertical Pull"
+    ],
+    "performance_attributes": [
+      "Upper Back Strength"
+    ],
+    "aft_events": [
+      "MDL",
+      "SDC"
+    ],
+    "equipment": [
+      "Pull-Up Bar",
+      "Resistance Band"
+    ],
+    "difficulty": "Beginner",
+    "description": "Regression to build pull-up capacity progressively."
+  },
+  {
+    "id": "face-pull",
+    "canonical_name": "Face Pull",
+    "exercise_category": "Upper Body Pull",
+    "movement_pattern": [
+      "Horizontal Pull"
+    ],
+    "performance_attributes": [
+      "Postural Control",
+      "Upper Back Strength"
+    ],
+    "aft_events": [
+      "HRP",
+      "MDL"
+    ],
+    "equipment": [
+      "Resistance Band",
+      "Cable"
+    ],
+    "difficulty": "Beginner",
+    "description": "Shoulder-friendly pull for posture and upper-back support."
+  },
+  {
+    "id": "rope-climb-pull",
+    "canonical_name": "Rope Pull From Floor",
+    "exercise_category": "Upper Body Pull",
+    "movement_pattern": [
+      "Vertical Pull"
+    ],
+    "performance_attributes": [
+      "Grip Strength",
+      "Upper Back Strength"
+    ],
+    "aft_events": [
+      "MDL",
+      "SDC"
+    ],
+    "equipment": [
+      "Rope"
+    ],
+    "difficulty": "Intermediate",
+    "description": "Field-expedient rope pulling for grip endurance."
+  },
+  {
+    "id": "towel-row",
+    "canonical_name": "Towel Row",
+    "exercise_category": "Upper Body Pull",
+    "movement_pattern": [
+      "Horizontal Pull"
+    ],
+    "performance_attributes": [
+      "Grip Strength",
+      "Upper Back Strength"
+    ],
+    "aft_events": [
+      "MDL",
+      "SDC"
+    ],
+    "equipment": [
+      "Towel",
+      "Bodyweight"
+    ],
+    "difficulty": "Beginner",
+    "description": "Improvised pulling variation for low-equipment settings."
+  },
+  {
+    "id": "sandbag-row",
+    "canonical_name": "Sandbag Row",
+    "exercise_category": "Upper Body Pull",
+    "movement_pattern": [
+      "Horizontal Pull"
+    ],
+    "performance_attributes": [
+      "Upper Back Strength",
+      "Grip Strength"
+    ],
+    "aft_events": [
+      "MDL",
+      "SDC"
+    ],
+    "equipment": [
+      "Sandbag"
+    ],
+    "difficulty": "Beginner",
+    "description": "Odd-object pull supporting practical strength transfer."
+  },
+  {
+    "id": "hip-thrust",
+    "canonical_name": "Posterior Chain Hip Thrust",
+    "exercise_category": "Posterior Chain Strength",
+    "movement_pattern": [
+      "Hip Hinge"
+    ],
+    "performance_attributes": [
+      "Posterior Chain Endurance",
+      "Lower Body Strength"
+    ],
+    "aft_events": [
+      "MDL",
+      "SDC"
+    ],
+    "equipment": [
+      "Barbell",
+      "Bench"
+    ],
+    "difficulty": "Intermediate",
+    "description": "Builds hip extension strength for sprint and pull tasks."
+  },
+  {
+    "id": "glute-bridge",
+    "canonical_name": "Glute Bridge",
+    "exercise_category": "Posterior Chain Strength",
+    "movement_pattern": [
+      "Hip Hinge"
+    ],
+    "performance_attributes": [
+      "Posterior Chain Endurance"
+    ],
+    "aft_events": [
+      "MDL",
+      "PLK"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ],
+    "difficulty": "Beginner",
+    "description": "Simple posterior chain activation for field and gym use."
+  },
+  {
+    "id": "hamstring-curl-slider",
+    "canonical_name": "Hamstring Slider Curl",
+    "exercise_category": "Posterior Chain Strength",
+    "movement_pattern": [
+      "Hip Hinge"
+    ],
+    "performance_attributes": [
+      "Posterior Chain Endurance",
+      "Core Stability"
+    ],
+    "aft_events": [
+      "MDL",
+      "2MR"
+    ],
+    "equipment": [
+      "Towel",
+      "Bodyweight"
+    ],
+    "difficulty": "Beginner",
+    "description": "Minimal-equipment hamstring exercise using floor sliders."
+  },
+  {
+    "id": "calf-raise",
+    "canonical_name": "Lower Leg Strength Calf Raise",
+    "exercise_category": "Lower Leg Strength",
+    "movement_pattern": [
+      "Ankle Extension"
+    ],
+    "performance_attributes": [
+      "Running Economy",
+      "Leg Endurance"
+    ],
+    "aft_events": [
+      "2MR",
+      "SDC"
+    ],
+    "equipment": [
+      "Bodyweight",
+      "Dumbbells"
+    ],
+    "difficulty": "Beginner",
+    "description": "Improves lower-leg stiffness and running support."
+  },
+  {
+    "id": "single-leg-calf-raise",
+    "canonical_name": "Single-Leg Calf Raise",
+    "exercise_category": "Lower Leg Strength",
+    "movement_pattern": [
+      "Ankle Extension",
+      "Single-Leg Balance"
+    ],
+    "performance_attributes": [
+      "Running Economy",
+      "Balance"
+    ],
+    "aft_events": [
+      "2MR"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ],
+    "difficulty": "Beginner",
+    "description": "Unilateral lower-leg conditioning for run durability."
+  },
+  {
+    "id": "copenhagen-plank",
+    "canonical_name": "Copenhagen Plank",
+    "exercise_category": "Core Stability",
+    "movement_pattern": [
+      "Anti-Lateral Flexion"
+    ],
+    "performance_attributes": [
+      "Core Stability",
+      "Hip Strength"
+    ],
+    "aft_events": [
+      "PLK",
+      "SDC"
+    ],
+    "equipment": [
+      "Bench",
+      "Bodyweight"
+    ],
+    "difficulty": "Intermediate",
+    "description": "Targets trunk and adductor strength for lateral control."
+  },
+  {
+    "id": "monster-walk",
+    "canonical_name": "Band Monster Walk",
+    "exercise_category": "Hip Stability",
+    "movement_pattern": [
+      "Lateral Locomotion"
+    ],
+    "performance_attributes": [
+      "Hip Strength",
+      "Stability"
+    ],
+    "aft_events": [
+      "SDC",
+      "2MR"
+    ],
+    "equipment": [
+      "Resistance Band"
+    ],
+    "difficulty": "Beginner",
+    "description": "Supports knee and hip control for running and shuffling."
+  },
+  {
+    "id": "band-pull-apart",
+    "canonical_name": "Band Pull-Apart",
+    "exercise_category": "Upper Back Activation",
+    "movement_pattern": [
+      "Horizontal Pull"
+    ],
+    "performance_attributes": [
+      "Postural Control"
+    ],
+    "aft_events": [
+      "HRP",
+      "MDL"
+    ],
+    "equipment": [
+      "Resistance Band"
+    ],
+    "difficulty": "Beginner",
+    "description": "Low-load upper-back work improving pressing posture."
+  },
+  {
+    "id": "burpee",
+    "canonical_name": "Burpee",
+    "exercise_category": "Field Conditioning",
+    "movement_pattern": [
+      "Locomotion",
+      "Horizontal Push"
+    ],
+    "performance_attributes": [
+      "Work Capacity",
+      "Anaerobic Power"
+    ],
+    "aft_events": [
+      "SDC",
+      "HRP"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ],
+    "difficulty": "Intermediate",
+    "description": "High-output field drill for repeat effort capacity."
+  },
+  {
+    "id": "sandbag-clean",
+    "canonical_name": "Sandbag Clean",
+    "exercise_category": "Field Power",
+    "movement_pattern": [
+      "Hip Hinge",
+      "Triple Extension"
+    ],
+    "performance_attributes": [
+      "Explosive Power",
+      "Work Capacity"
+    ],
+    "aft_events": [
+      "SPT",
+      "SDC"
+    ],
+    "equipment": [
+      "Sandbag"
+    ],
+    "difficulty": "Intermediate",
+    "description": "Odd-object explosive lift useful in field PT contexts."
+  },
+  {
+    "id": "ruck-squat",
+    "canonical_name": "Ruck Squat",
+    "exercise_category": "Field Strength",
+    "movement_pattern": [
+      "Squat"
+    ],
+    "performance_attributes": [
+      "Lower Body Strength",
+      "Work Capacity"
+    ],
+    "aft_events": [
+      "MDL",
+      "SDC"
+    ],
+    "equipment": [
+      "Ruck"
+    ],
+    "difficulty": "Beginner",
+    "description": "Loaded squat using ruck for limited-equipment training."
+  },
+  {
+    "id": "ruck-lunge",
+    "canonical_name": "Ruck Lunge",
+    "exercise_category": "Field Strength",
+    "movement_pattern": [
+      "Lunge"
+    ],
+    "performance_attributes": [
+      "Leg Endurance",
+      "Work Capacity"
+    ],
+    "aft_events": [
+      "SDC",
+      "2MR"
+    ],
+    "equipment": [
+      "Ruck"
+    ],
+    "difficulty": "Beginner",
+    "description": "Field-expedient unilateral conditioning with ruck load."
+  },
+  {
+    "id": "ruck-step-up",
+    "canonical_name": "Ruck Step-Up",
+    "exercise_category": "Field Strength",
+    "movement_pattern": [
+      "Step-Up"
+    ],
+    "performance_attributes": [
+      "Leg Endurance",
+      "Balance"
+    ],
+    "aft_events": [
+      "SDC",
+      "2MR"
+    ],
+    "equipment": [
+      "Ruck",
+      "Bench"
+    ],
+    "difficulty": "Beginner",
+    "description": "Mission-relevant stepping under load."
+  },
+  {
+    "id": "ammo-can-carry",
+    "canonical_name": "Ammo Can Carry",
+    "exercise_category": "Loaded Carry",
+    "movement_pattern": [
+      "Carry",
+      "Gait"
+    ],
+    "performance_attributes": [
+      "Grip Strength",
+      "Work Capacity"
+    ],
+    "aft_events": [
+      "SDC",
+      "MDL"
+    ],
+    "equipment": [
+      "Ammo Can"
+    ],
+    "difficulty": "Beginner",
+    "description": "Improvised carry option for motor pool training."
+  },
+  {
+    "id": "ammo-can-press",
+    "canonical_name": "Ammo Can Press",
+    "exercise_category": "Field Pressing",
+    "movement_pattern": [
+      "Vertical Push"
+    ],
+    "performance_attributes": [
+      "Upper Body Strength",
+      "Muscular Endurance"
+    ],
+    "aft_events": [
+      "HRP",
+      "SPT"
+    ],
+    "equipment": [
+      "Ammo Can"
+    ],
+    "difficulty": "Beginner",
+    "description": "Field-expedient pressing pattern for shoulder and triceps work."
+  },
+  {
+    "id": "sandbag-shoulder-carry",
+    "canonical_name": "Sandbag Shoulder Carry",
+    "exercise_category": "Loaded Carry",
+    "movement_pattern": [
+      "Carry",
+      "Anti-Lateral Flexion"
+    ],
+    "performance_attributes": [
+      "Core Stability",
+      "Work Capacity"
+    ],
+    "aft_events": [
+      "SDC",
+      "PLK"
+    ],
+    "equipment": [
+      "Sandbag"
+    ],
+    "difficulty": "Intermediate",
+    "description": "Uneven carry pattern that challenges trunk stability."
+  },
+  {
+    "id": "sandbag-front-squat",
+    "canonical_name": "Sandbag Front Squat",
+    "exercise_category": "Field Strength",
+    "movement_pattern": [
+      "Squat"
+    ],
+    "performance_attributes": [
+      "Lower Body Strength",
+      "Core Stability"
+    ],
+    "aft_events": [
+      "MDL",
+      "SDC"
+    ],
+    "equipment": [
+      "Sandbag"
+    ],
+    "difficulty": "Beginner",
+    "description": "Front-loaded squat alternative without barbell access."
+  },
+  {
+    "id": "log-deadlift",
+    "canonical_name": "Log Deadlift",
+    "exercise_category": "Field Strength",
+    "movement_pattern": [
+      "Hip Hinge"
+    ],
+    "performance_attributes": [
+      "Max Strength",
+      "Grip Strength"
+    ],
+    "aft_events": [
+      "MDL"
+    ],
+    "equipment": [
+      "Log"
+    ],
+    "difficulty": "Intermediate",
+    "description": "Improvised deadlift option using field objects."
+  },
+  {
+    "id": "towel-pull-up",
+    "canonical_name": "Towel Pull-Up",
+    "exercise_category": "Upper Body Pull",
+    "movement_pattern": [
+      "Vertical Pull"
+    ],
+    "performance_attributes": [
+      "Grip Strength",
+      "Upper Back Strength"
+    ],
+    "aft_events": [
+      "MDL",
+      "SDC"
+    ],
+    "equipment": [
+      "Pull-Up Bar",
+      "Towel"
+    ],
+    "difficulty": "Advanced",
+    "description": "Grip-intensive pull-up variation for carryover to carries."
+  },
+  {
+    "id": "ruck-march",
+    "canonical_name": "Ruck March",
+    "exercise_category": "Field Conditioning",
+    "movement_pattern": [
+      "Locomotion",
+      "Carry"
+    ],
+    "performance_attributes": [
+      "Aerobic Capacity",
+      "Work Capacity"
+    ],
+    "aft_events": [
+      "2MR",
+      "SDC"
+    ],
+    "equipment": [
+      "Ruck"
+    ],
+    "difficulty": "Beginner",
+    "description": "Operational load carriage base-conditioning drill."
+  }
+]

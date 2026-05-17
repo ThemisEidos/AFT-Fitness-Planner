@@ -1,0 +1,149 @@
+{
+  "version": "0.2",
+  "taxonomy_order": [
+    "aft_event",
+    "performance_attribute",
+    "movement_pattern",
+    "exercise_category",
+    "exercise"
+  ],
+  "standards_reference": {
+    "movement_patterns": "documentation/MOVEMENT_PATTERN_STANDARD.md",
+    "performance_attributes": "documentation/PERFORMANCE_ATTRIBUTE_STANDARD.md",
+    "normalization_rules": "documentation/EXERCISE_NORMALIZATION_RULES.md",
+    "taxonomy": "documentation/EXERCISE_TAXONOMY.md"
+  },
+  "examples": [
+    {
+      "canonical_name": "Trap Bar Deadlift",
+      "movement_pattern": "Hip Hinge",
+      "performance_attributes": [
+        "Max Strength",
+        "Core Stability"
+      ],
+      "aft_events": [
+        "MDL",
+        "SDC"
+      ],
+      "equipment": [
+        "trap_bar"
+      ],
+      "difficulty": "intermediate",
+      "exercise_category": "Deadlift Variation"
+    },
+    {
+      "canonical_name": "Hand-Release Push-Up",
+      "movement_pattern": "Horizontal Push",
+      "performance_attributes": [
+        "Muscular Endurance",
+        "Core Stability"
+      ],
+      "aft_events": [
+        "HRP"
+      ],
+      "equipment": [
+        "bodyweight"
+      ],
+      "difficulty": "beginner",
+      "exercise_category": "Push-Up Variation"
+    },
+    {
+      "canonical_name": "Farmer Carry",
+      "movement_pattern": "Carry",
+      "performance_attributes": [
+        "Grip Strength",
+        "Anaerobic Capacity"
+      ],
+      "aft_events": [
+        "SDC",
+        "MDL"
+      ],
+      "equipment": [
+        "dumbbell",
+        "kettlebell"
+      ],
+      "difficulty": "beginner",
+      "exercise_category": "Loaded Carry"
+    },
+    {
+      "canonical_name": "Medicine Ball Chest Throw",
+      "movement_pattern": "Power Development",
+      "performance_attributes": [
+        "Explosive Power",
+        "Coordination"
+      ],
+      "aft_events": [
+        "SPT"
+      ],
+      "equipment": [
+        "medicine_ball"
+      ],
+      "difficulty": "beginner",
+      "exercise_category": "Throwing Power"
+    },
+    {
+      "canonical_name": "Side Plank",
+      "movement_pattern": "Anti-Rotation",
+      "performance_attributes": [
+        "Core Stability",
+        "Muscular Endurance"
+      ],
+      "aft_events": [
+        "PLK"
+      ],
+      "equipment": [
+        "bodyweight"
+      ],
+      "difficulty": "beginner",
+      "exercise_category": "Trunk Stability Hold"
+    },
+    {
+      "canonical_name": "Tempo Run",
+      "movement_pattern": "Locomotion",
+      "performance_attributes": [
+        "Aerobic Endurance"
+      ],
+      "aft_events": [
+        "2MR"
+      ],
+      "equipment": [
+        "none"
+      ],
+      "difficulty": "intermediate",
+      "exercise_category": "Running Endurance"
+    },
+    {
+      "canonical_name": "25m Sprint Repeat",
+      "movement_pattern": "Sprint",
+      "performance_attributes": [
+        "Anaerobic Capacity",
+        "Explosive Power"
+      ],
+      "aft_events": [
+        "SDC"
+      ],
+      "equipment": [
+        "none"
+      ],
+      "difficulty": "intermediate",
+      "exercise_category": "Sprint Development"
+    },
+    {
+      "canonical_name": "Dumbbell Split Squat",
+      "movement_pattern": "Lunge",
+      "performance_attributes": [
+        "Max Strength",
+        "Coordination"
+      ],
+      "aft_events": [
+        "MDL",
+        "SDC"
+      ],
+      "equipment": [
+        "dumbbell"
+      ],
+      "difficulty": "intermediate",
+      "exercise_category": "Unilateral Squat"
+    }
+  ]
+}

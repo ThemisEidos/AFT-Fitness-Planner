@@ -1,0 +1,32 @@
+[
+  {
+    "id": "mdl",
+    "name": "3-Rep Maximum Deadlift (MDL)",
+    "description": "Tests muscular strength and explosive power."
+  },
+  {
+    "id": "spt",
+    "name": "Standing Power Throw (SPT)",
+    "description": "Tests explosive power."
+  },
+  {
+    "id": "hrp",
+    "name": "Hand Release Push-Up (HRP)",
+    "description": "Tests upper body muscular endurance."
+  },
+  {
+    "id": "sdc",
+    "name": "Sprint-Drag-Carry (SDC)",
+    "description": "Tests agility, muscular endurance, and anaerobic capacity."
+  },
+  {
+    "id": "plk",
+    "name": "Plank (PLK)",
+    "description": "Tests core muscular endurance."
+  },
+  {
+    "id": "2mr",
+    "name": "2-Mile Run (2MR)",
+    "description": "Tests aerobic endurance."
+  }
+]

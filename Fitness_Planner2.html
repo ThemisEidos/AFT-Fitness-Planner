@@ -1,0 +1,590 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Workout Planner by Muscle Group</title>
+    <style>
+        body { 
+            font-family: Arial, sans-serif;
+            background-color: #222; /* Very dark grey background color */
+            color: #ccc; /* Slightly less bright text color */
+        }
+        h1 { 
+            color: #b7b700; /* Slightly darker yellow color for title */
+            margin-bottom: 20px; 
+            text-align: center; 
+            font-size: 48px; /* Increased font size for the title */
+            font-weight: bold; /* Thicker font */
+            padding: 10px; /* Padding around the title */
+            display: inline-block; /* Ensures the underline wraps around the text */
+            text-shadow: -2px -2px 0 black, 2px -2px 0 black, -2px 2px 0 black, 2px 2px 0 black; /* Black outline effect */
+            font-family: 'Eras Bold ITC', sans-serif; /* Font family for the page title */
+        }
+        h2 { 
+            color: #b7b700; /* Slightly darker yellow color for section headers */
+            margin-top: 20px; 
+            font-size: 28px; /* Increased font size for section headers */
+            padding-right: 200px; 
+            position: relative; /* Added position relative */
+            font-family: 'Eras Bold ITC', sans-serif; /* Font family for section headers */
+            text-shadow: -2px -2px 0 black, 2px -2px 0 black, -2px 2px 0 black, 2px 2px 0 black; /* Black shadow for 3D effect */
+        } 
+        h2::after {
+            content: "";
+            position: absolute;
+            bottom: -10px; /* Moves the underline up a little bit */
+            left: 0;
+            width: calc(100% - 200px); /* Extends halfway across the page to the right */
+            height: 5px; /* Thickness of the underline */
+            background-color: black; /* Changed underline color to black */
+            box-shadow: 0 0 5px grey; /* Added grey shadow around the underline */
+        }
+        .subsection { 
+            margin-left: 20px; /* Added indentation to subsections */
+            color: #eee; /* Off-white color for subsection headers */
+            position: relative; /* Added position relative */
+            text-shadow: -1px -1px 0 black, 1px -1px 0 black, -1px 1px 0 black, 1px 1px 0 black; /* Added black shadow behind the text */
+        }
+        .subsection::after {
+            content: "";
+            position: absolute;
+            bottom: -5px; /* Adjust the distance of the underline from the text */
+            left: 0;
+            width: 3in; /* Length of the underline */
+            height: 3px; /* Thickness of the underline */
+            background-color: black; /* Color of the underline */
+        }
+        div.section { 
+            background-color: #333; 
+            padding: 10px; 
+            border-radius: 5px; 
+            margin-bottom: 20px; 
+            border: 2px solid #ccc; 
+        } /* Added border around the whole section */
+        ul { 
+            list-style: none; 
+            padding: 0; 
+        }
+        li { 
+            margin-bottom: 5px; 
+            cursor: pointer; 
+        }
+        .checkbox-container {
+            display: inline-block;
+            width: 20px;
+            height: 20px;
+            background-color: transparent; /* Transparent color for the circles */
+            border: 2px solid #777; /* Border for the circles */
+            border-radius: 50%; /* Makes the checkbox round */
+            margin-right: 10px;
+            cursor: pointer;
+            position: relative;
+        }
+        .checkmark {
+            display: none; /* Hide the white checkmark */
+        }
+        .checkbox-container input {
+            visibility: hidden; /* Hide the default checkbox */
+        }
+        .checkbox-container input:checked + .checkmark {
+            display: block;
+            width: 16px;
+            height: 16px;
+            border-radius: 50%;
+            background-color: #b7b700; /* Yellow background color for filled circles */
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            border: 3px solid #000; /* Black border for the checkmark */
+        }
+        li:hover { 
+            background-color: #555; 
+        } /* Adds hover effect on list items */
+    </style>
+    <script>
+        document.addEventListener('DOMContentLoaded', (event) => {
+            // Load saved checkbox states
+            document.querySelectorAll('input[type="checkbox"]').forEach(checkbox => {
+                const checked = localStorage.getItem(checkbox.id);
+                checkbox.checked = checked === 'true';
+            });
+
+            // Save checkbox state
+            document.querySelectorAll('input[type="checkbox"]').forEach(checkbox => {
+                checkbox.addEventListener('change', function() {
+                    localStorage.setItem(this.id, this.checked);
+                });
+            });
+        });
+
+        function resetCheckboxes() {
+            document.querySelectorAll('input[type="checkbox"]').forEach(checkbox => {
+                checkbox.checked = false;
+                localStorage.setItem(checkbox.id, 'false');
+            });
+        }
+    </script>
+</head>
+<body>
+
+   <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive Fitness Guide</title>
+    <style>
+        /* Your existing CSS styles */
+        table {
+            margin: auto; /* Center the table horizontally */
+            width: 80%; /* Stretch the table width */
+            border-collapse: collapse; /* Collapse table borders */
+            text-align: center; /* Center align table text */
+            font-size: 120%; /* Increase font size by 20% */
+        }
+        th, td {
+            padding: 10px; /* Add padding to table cells */
+            width: 50%; /* Make both columns equal width */
+            border: 2px solid grey; /* Change border color to grey */
+        }
+        th {
+            font-weight: bold; /* Make table header text bold */
+            text-decoration: underline; /* Underline table header text */
+        }
+        caption {
+            font-weight: bold; /* Make caption text bold */
+            font-size: 28px; /* Increase font size of caption by 20% */
+            font-family: 'Eras Bold ITC', sans-serif; /* Apply the font style of the page title */
+        }
+    </style>
+    <script>
+        /* Your existing JavaScript code */
+    </script>
+</head>
+<body>
+    <table border="1">
+        <caption>ACFT</caption>
+        <thead>
+            <tr>
+                <th><b>Event</b></th> <!-- Make Event bold -->
+                <th><b>Training</b></th> <!-- Make Training bold -->
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Deadlift</td>
+                <td>Deadlift / Grip</td>
+            </tr>
+            <tr>
+                <td>Throw</td>
+                <td>Explosive / Sprints</td>
+            </tr>
+            <tr>
+                <td>Push</td>
+                <td>Chest / Shoulders / Arms</td>
+            </tr>
+            <tr>
+                <td>Sprint</td>
+                <td>Explosive / Sprints</td>
+            </tr>
+            <tr>
+                <td>Plank</td>
+                <td>Core</td>
+            </tr>
+            <tr>
+                <td>2mile</td>
+                <td>Sprints</td>
+            </tr>
+        </tbody>
+    </table>
+    
+    <h1>Workout Planner by Muscle Group</h1>
+
+    <!-- Rest of your HTML content goes here -->
+
+</body>
+</html>
+
+
+<div id="reset-button-container">
+    <button onclick="resetCheckboxes()">Reset All</button>
+</div>
+
+    <div class="section">
+        <h2>CHEST</h2>
+        <div class="subsection">
+            <h3>Upper</h3>
+            <ul>
+                <li><label class="checkbox-container"><input type="checkbox" id="chest1"><span class="checkmark"></span></label> Reverse grip bench press</li>
+                <li><label class="checkbox-container"><input type="checkbox" id="chest2"><span class="checkmark"></span></label> Dumbbell hex press</li>
+                <li><label class="checkbox-container"><input type="checkbox" id="chest3"><span class="checkmark"></span></label> Landmine chest press</li>
+            </ul>
+        </div>
+
+        <div class="subsection">
+            <h3>Lower</h3>
+            <ul>
+                <li><label class="checkbox-container"><input type="checkbox" id="chest4"><span class="checkmark"></span></label> Dip</li>
+                <li><label class="checkbox-container"><input type="checkbox" id="chest5"><span class="checkmark"></span></label> Dumbbell fly</li>
+                <li><label class="checkbox-container"><input type="checkbox" id="chest6"><span class="checkmark"></span></label> Incline push up (burn out)</li>
+            </ul>
+        </div>
+
+        <div class="subsection">
+            <h3>Inner</h3>
+            <ul>
+                <li><label class="checkbox-container"><input type="checkbox" id="chest7"><span class="checkmark"></span></label> Svend press (two plates held together)</li>
+                <li><label class="checkbox-container"><input type="checkbox" id="chest8"><span class="checkmark"></span></label> Diamond push up on medicine ball</li>
+                <li><label class="checkbox-container"><input type="checkbox" id="chest9"><span class="checkmark"></span></label> Dumbbell hex press</li>
+                <li><label class="checkbox-container"><input type="checkbox" id="chest10"><span class="checkmark"></span></label> Dips</li>
+            </ul>
+        </div>
+    </div>
+
+    
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Workout Planner by Muscle Group</title>
+    <style>
+        /* Styles from previous section remain unchanged */
+        /* You can find the full styles in the previous code snippet */
+    </style>
+    <script>
+        /* JavaScript code from previous section remains unchanged */
+        /* You can find the full JavaScript code in the previous code snippet */
+    </script>
+</head>
+<body>
+    <!-- HTML code from previous section remains unchanged -->
+    
+
+    <div class="section">
+        <h2>TRICEPS</h2>
+        <div class="subsection">
+            <h3>Long Head</h3>
+            <ul>
+                <li><label class="checkbox-container"><input type="checkbox" id="triceps1"><span class="checkmark"></span></label> Overhead extensions</li>
+                <li><label class="checkbox-container"><input type="checkbox" id="triceps2"><span class="checkmark"></span></label> Skull Crusher (2 dumbbell on bench)</li>
+            </ul>
+        </div>
+
+        <div class="subsection">
+            <h3>Lateral Head</h3>
+            <ul>
+                <li><label class="checkbox-container"><input type="checkbox" id="triceps3"><span class="checkmark"></span></label> Close Grip Bench Press</li>
+                <li><label class="checkbox-container"><input type="checkbox" id="triceps4"><span class="checkmark"></span></label> Dumbbell Kick Back</li>
+            </ul>
+        </div>
+
+        <div class="subsection">
+            <h3>Medial Head</h3>
+            <ul>
+                <li><label class="checkbox-container"><input type="checkbox" id="triceps5"><span class="checkmark"></span></label> Close Grip Bench Press</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="section">
+        <h2>SHOULDERS</h2>
+        <div class="subsection">
+            <h3>Anterior Shoulder Head</h3>
+            <ul>
+                <li><label class="checkbox-container"><input type="checkbox" id="shoulders1"><span class="checkmark"></span></label> Dumbbell Overhead Press</li>
+                <li><label class="checkbox-container"><input type="checkbox" id="shoulders2"><span class="checkmark"></span></label> Barbell Military Press</li>
+            </ul>
+        </div>
+
+        <div class="subsection">
+            <h3>Lateral Shoulder Head</h3>
+            <ul>
+                <li><label class="checkbox-container"><input type="checkbox" id="shoulders3"><span class="checkmark"></span></label> Dumbbell Overhead Press</li>
+                <li><label class="checkbox-container"><input type="checkbox" id="shoulders4"><span class="checkmark"></span></label> Barbell Military Press</li>
+                <li><label class="checkbox-container"><input type="checkbox" id="shoulders5"><span class="checkmark"></span></label> Arnold Press (dumbbell overhead press with twist)</li>
+            </ul>
+        </div>
+
+        <div class="subsection">
+            <h3>Lateral Deltoid</h3>
+            <ul>
+                <li><label class="checkbox-container"><input type="checkbox" id="shoulders6"><span class="checkmark"></span></label> Bent-Arm Lateral Raise (flys)</li>
+            </ul>
+        </div>
+
+        <div class="subsection">
+            <h3>Back of Shoulders</h3>
+            <ul>
+                <li><label class="checkbox-container"><input type="checkbox" id="shoulders7"><span class="checkmark"></span></label> Hi Row (bent over row but hips bend 90°)</li>
+            </ul>
+        </div>
+
+        <div class="subsection">
+            <h3>Traps</h3>
+            <ul>
+                <li><label class="checkbox-container"><input type="checkbox" id="shoulders8"><span class="checkmark"></span></label> Barbell Shrugs</li>
+            </ul>
+        </div>
+    </div>
+
+    
+
+</body>
+</html>
+<div class="section">
+    <h2>BICEPS</h2>
+    <div class="subsection">
+        <h3>Brachialis (Outside Width)</h3>
+        <ul>
+            <li><label class="checkbox-container"><input type="checkbox" id="biceps1"><span class="checkmark"></span></label> Cross Body Hammer Curl</li>
+            <li><label class="checkbox-container"><input type="checkbox" id="biceps2"><span class="checkmark"></span></label> Reverse Grip EZ Bar Incline Bench</li>
+        </ul>
+    </div>
+
+    <div class="subsection">
+        <h3>Short Head (Inside Width)</h3>
+        <ul>
+            <li><label class="checkbox-container"><input type="checkbox" id="biceps3"><span class="checkmark"></span></label> Concentration Curl (elbow inside knee)</li>
+            <li><label class="checkbox-container"><input type="checkbox" id="biceps4"><span class="checkmark"></span></label> Incline Bench Dumbbell Curl (palms out)</li>
+        </ul>
+    </div>
+
+    <div class="subsection">
+        <h3>Long Head (Peak)</h3>
+        <ul>
+            <li><label class="checkbox-container"><input type="checkbox" id="biceps5"><span class="checkmark"></span></label> Incline Bench Dumbbell Curl</li>
+            <li><label class="checkbox-container"><input type="checkbox" id="biceps6"><span class="checkmark"></span></label> Narrow Grip Barbell Curl</li>
+        </ul>
+    </div>
+</div>
+
+<div class="section">
+    <h2>UPPER BACK</h2>
+    <div class="subsection">
+        <h3>Suitcase Row</h3>
+        <ul>
+            <li><label class="checkbox-container"><input type="checkbox" id="upperback1"><span class="checkmark"></span></label> Suitcase Row (dumbbell bent over row back to hips)(picking up suitcases)</li>
+            <li><label class="checkbox-container"><input type="checkbox" id="upperback2"><span class="checkmark"></span></label> Bent Over High Row (like barbell)</li>
+        </ul>
+    </div>
+
+    <div class="subsection">
+        <h3>Reverse Fly</h3>
+        <ul>
+            <li><label class="checkbox-container"><input type="checkbox" id="upperback3"><span class="checkmark"></span></label> Reverse Fly</li>
+        </ul>
+    </div>
+
+    <div class="subsection">
+        <h3>Dumbbell Deadlift</h3>
+        <ul>
+            <li><label class="checkbox-container"><input type="checkbox" id="upperback4"><span class="checkmark"></span></label> Dumbbell Deadlift (go heavy)</li>
+        </ul>
+    </div>
+
+    <div class="subsection">
+        <h3>Pull Over (Lats)</h3>
+        <ul>
+            <li><label class="checkbox-container"><input type="checkbox" id="upperback5"><span class="checkmark"></span></label> Pull Over (Lats)(perpendicular on bench hips free, lift in line top of head)</li>
+        </ul>
+    </div>
+
+    <div class="subsection">
+        <h3>Renegade Rows</h3>
+        <ul>
+            <li><label class="checkbox-container"><input type="checkbox" id="upperback6"><span class="checkmark"></span></label> Renegade Rows (push up position dumbbell, pull back)</li>
+        </ul>
+    </div>
+
+    <div class="subsection">
+        <h3>Single Arm Dumbbell Row</h3>
+        <ul>
+            <li><label class="checkbox-container"><input type="checkbox" id="upperback7"><span class="checkmark"></span></label> Single Arm Dumbbell Row (lean on bench)</li>
+        </ul>
+    </div>
+</div>
+<div class="section">
+    <h2>FOREARM / GRIP</h2>
+    <div class="subsection">
+        <h3>Barbell Wrist Curl</h3>
+        <ul>
+            <li><label class="checkbox-container"><input type="checkbox" id="forearm1"><span class="checkmark"></span></label> Barbell Wrist Curl</li>
+            <li><label class="checkbox-container"><input type="checkbox" id="forearm2"><span class="checkmark"></span></label> Reverse Wrist Curl</li>
+        </ul>
+    </div>
+
+    <div class="subsection">
+        <h3>Hammer Curl</h3>
+        <ul>
+            <li><label class="checkbox-container"><input type="checkbox" id="forearm3"><span class="checkmark"></span></label> Hammer Curl</li>
+            <li><label class="checkbox-container"><input type="checkbox" id="forearm4"><span class="checkmark"></span></label> Reverse Grip E-Z Bar Curl</li>
+        </ul>
+    </div>
+
+    <div class="subsection">
+        <h3>Plate Pinch</h3>
+        <ul>
+            <li><label class="checkbox-container"><input type="checkbox" id="forearm5"><span class="checkmark"></span></label> Plate Pinch</li>
+            <li><label class="checkbox-container"><input type="checkbox" id="forearm6"><span class="checkmark"></span></label> Farmer Carry</li>
+        </ul>
+    </div>
+</div>
+
+<div class="section">
+    <h2>ABS/CORE</h2>
+    <div class="subsection">
+        <h3>V-ups</h3>
+        <ul>
+            <li><label class="checkbox-container"><input type="checkbox" id="abs1"><span class="checkmark"></span></label> V-ups (weighted)</li>
+            <li><label class="checkbox-container"><input type="checkbox" id="abs2"><span class="checkmark"></span></label> Planks (weighted)</li>
+        </ul>
+    </div>
+
+    <div class="subsection">
+        <h3>Leg lifts</h3>
+        <ul>
+            <li><label class="checkbox-container"><input type="checkbox" id="abs3"><span class="checkmark"></span></label> Leg lifts (weighted)</li>
+            <li><label class="checkbox-container"><input type="checkbox" id="abs4"><span class="checkmark"></span></label> Side V-ups (Obliques)</li>
+        </ul>
+    </div>
+
+    <div class="subsection">
+        <h3>Decline sit ups</h3>
+        <ul>
+            <li><label class="checkbox-container"><input type="checkbox" id="abs5"><span class="checkmark"></span></label> Decline sit ups (weighted)</li>
+            <li><label class="checkbox-container"><input type="checkbox" id="abs6"><span class="checkmark"></span></label> Long arm crunch (weighted)</li>
+        </ul>
+    </div>
+
+    <div class="subsection">
+        <h3>Jackknives</h3>
+        <ul>
+            <li><label class="checkbox-container"><input type="checkbox" id="abs7"><span class="checkmark"></span></label> Jackknives</li>
+            <li><label class="checkbox-container"><input type="checkbox" id="abs8"><span class="checkmark"></span></label> Bar pull leg lifts</li>
+        </ul>
+    </div>
+
+    <div class="subsection">
+        <h3>Side Planks</h3>
+        <ul>
+            <li><label class="checkbox-container"><input type="checkbox" id="abs9"><span class="checkmark"></span></label> Side Planks</li>
+        </ul>
+    </div>
+</div>
+<div class="section">
+    <h2>LEGS</h2>
+    <div class="subsection">
+        <h3>Squats</h3>
+        <ul>
+            <li><label class="checkbox-container"><input type="checkbox" id="legs1"><span class="checkmark"></span></label> Back Squats</li>
+            <li><label class="checkbox-container"><input type="checkbox" id="legs2"><span class="checkmark"></span></label> Front Squats</li>
+        </ul>
+    </div>
+
+    <div class="subsection">
+        <h3>Lunges</h3>
+        <ul>
+            <li><label class="checkbox-container"><input type="checkbox" id="legs3"><span class="checkmark"></span></label> Lunges</li>
+            <li><label class="checkbox-container"><input type="checkbox" id="legs4"><span class="checkmark"></span></label> Lateral Lunges (to the side)</li>
+        </ul>
+    </div>
+
+    <div class="subsection">
+        <h3>Step-ups</h3>
+        <ul>
+            <li><label class="checkbox-container"><input type="checkbox" id="legs5"><span class="checkmark"></span></label> Split Squats</li>
+            <li><label class="checkbox-container"><input type="checkbox" id="legs6"><span class="checkmark"></span></label> Bulgarian Split Squats</li>
+        </ul>
+    </div>
+
+    <div class="subsection">
+        <h3>Deadlifts</h3>
+        <ul>
+            <li><label class="checkbox-container"><input type="checkbox" id="legs7"><span class="checkmark"></span></label> Deadlifts</li>
+            <li><label class="checkbox-container"><input type="checkbox" id="legs8"><span class="checkmark"></span></label> Romanian Deadlifts</li>
+        </ul>
+    </div>
+
+    <div class="subsection">
+        <h3>Sled Work</h3>
+        <ul>
+            <li><label class="checkbox-container"><input type="checkbox" id="legs9"><span class="checkmark"></span></label> Sled Pull</li>
+            <li><label class="checkbox-container"><input type="checkbox" id="legs10"><span class="checkmark"></span></label> Sled Push</li>
+        </ul>
+    </div>
+</div>
+
+<div class="section">
+    <h2>BUTT</h2>
+    <div class="subsection">
+        <h3>Squats</h3>
+        <ul>
+            <li><label class="checkbox-container"><input type="checkbox" id="butt1"><span class="checkmark"></span></label> Single Leg Squat</li>
+            <li><label class="checkbox-container"><input type="checkbox" id="butt2"><span class="checkmark"></span></label> Split Squat</li>
+        </ul>
+    </div>
+
+    <div class="subsection">
+        <h3>Lunges</h3>
+        <ul>
+            <li><label class="checkbox-container"><input type="checkbox" id="butt3"><span class="checkmark"></span></label> Squats</li>
+            <li><label class="checkbox-container"><input type="checkbox" id="butt4"><span class="checkmark"></span></label> Step-ups</li>
+        </ul>
+    </div>
+</div>
+<div class="section">
+    <h2>LOWER BACK</h2>
+    <div class="subsection">
+        <h3>Exercises</h3>
+        <ul>
+            <li><label class="checkbox-container"><input type="checkbox" id="lowerback1"><span class="checkmark"></span></label> Kettlebell Swings</li>
+            <li><label class="checkbox-container"><input type="checkbox" id="lowerback2"><span class="checkmark"></span></label> Deadlift</li>
+        </ul>
+    </div>
+
+    <div class="subsection">
+        <h3>Strengthening</h3>
+        <ul>
+            <li><label class="checkbox-container"><input type="checkbox" id="lowerback3"><span class="checkmark"></span></label> Bridges (Hip Raises)</li>
+            <li><label class="checkbox-container"><input type="checkbox" id="lowerback4"><span class="checkmark"></span></label> Plank (Weighted)</li>
+        </ul>
+    </div>
+
+    <div class="subsection">
+        <h3>Stability</h3>
+        <ul>
+            <li><label class="checkbox-container"><input type="checkbox" id="lowerback5"><span class="checkmark"></span></label> Side Plank</li>
+        </ul>
+    </div>
+</div>
+
+<div class="section">
+    <h2>EXPLOSIVE</h2>
+    <div class="subsection">
+        <h3>Leg Explosiveness</h3>
+        <ul>
+            <li><label class="checkbox-container"><input type="checkbox" id="explosive1"><span class="checkmark"></span></label> Double Leg Bounds</li>
+            <li><label class="checkbox-container"><input type="checkbox" id="explosive2"><span class="checkmark"></span></label> Depth Drop — Tuck Jump</li>
+        </ul>
+    </div>
+
+    <div class="subsection">
+        <h3>Upper Body Explosiveness</h3>
+        <ul>
+            <li><label class="checkbox-container"><input type="checkbox" id="explosive3"><span class="checkmark"></span></label> Explosive Knee Planks (feet slide on paper)</li>
+            <li><label class="checkbox-container"><input type="checkbox" id="explosive4"><span class="checkmark"></span></label> Rebound Pushups</li>
+        </ul>
+    </div>
+
+    <div class="subsection">
+        <h3>Overall Explosiveness</h3>
+        <ul>
+            <li><label class="checkbox-container"><input type="checkbox" id="explosive5"><span class="checkmark"></span></label> Champion Strides (power hop scotch) leap 2 legs, single leg, 2 legs, other leg</li>
+        </ul>
+    </div>
+</div>

@@ -1,0 +1,129 @@
+AFT FITNESS PLANNER — PROJECT BIBLE v1
+1. CORE IDENTITY
+
+Project Name:
+AFT Fitness Planner
+
+Mission Statement:
+Provide a centralized, structured, and accessible system that enables Soldiers to understand, train for, track, and improve performance on the Army Fitness Test (AFT).
+
+2. PURPOSE (NON-NEGOTIABLE)
+
+This tool exists to:
+
+Consolidate all fitness-related knowledge into a single source
+Translate complex training knowledge into simple, usable guidance
+Enable users to:
+Learn
+Plan
+Execute
+Track
+Improve
+
+This is not just a workout planner.
+This is a performance system built around a standardized test (AFT).
+
+3. TARGET USER
+
+Soldiers wanting to improve performance in the AFT.
+
+User characteristics:
+
+No requirement to understand:
+Computer programming
+Fitness programming
+May be:
+Beginner
+Intermediate
+Advanced
+Needs:
+Clear guidance
+Structured information
+Practical application
+May have:
+Limited equipment
+Limited time
+Inconsistent training background
+4. CORE PRINCIPLES (ANCHORS)
+
+All development must follow these:
+
+Simplicity Over Complexity
+If a beginner cannot understand it, it fails.
+Function Over Aesthetics
+It must work before it looks good.
+Performance Driven
+Everything ties directly to improving AFT performance.
+Single Source of Truth
+No scattered information, duplication, or contradictions.
+Adaptability
+Must work in:
+Full gym environments
+Limited equipment environments
+Bodyweight-only conditions
+Practicality
+Only include methods that are realistic and effective in real-world conditions.
+5. SCOPE
+Phase 1 — Current Focus (Information Structure Only)
+Exercise library (organized and categorized)
+AFT event breakdown
+Mapping exercises to AFT events
+Foundational training concepts:
+Strength
+Endurance
+Explosiveness
+User education:
+How to train
+How to select exercises
+Phase 2 — Future (Not Active)
+Workout automation
+Calculators
+Score prediction tools
+Advanced programming systems
+Nutrition integration
+6. OUT OF SCOPE (FOR NOW)
+AI-generated workout plans
+Complex periodization systems
+Advanced sports science modeling
+Full mobile or web application development
+
+If it increases complexity without improving clarity, it is excluded.
+
+7. SUCCESS CRITERIA
+
+The project is successful when:
+
+A Soldier can:
+Open the tool
+Understand how to use it immediately
+Build a workout without external help
+A user can:
+Improve AFT performance using only this tool
+Information is:
+Structured
+Logical
+Easy to navigate
+8. CURRENT FOUNDATION
+
+Existing components include:
+
+Exercise library organized by muscle group
+Persistent checkbox tracking system
+AFT event reference table
+
+Current gaps:
+
+No structured learning path
+No defined user flow
+No clear linkage between exercises and AFT outcomes
+9. DESIGN PHILOSOPHY
+
+This tool should function as:
+
+A field manual, not a fitness blog
+A system, not a checklist
+A guide, not just a database
+10. DEVELOPMENT DISCIPLINE
+Build structure before features
+Organize before expanding
+Validate usability before adding complexity

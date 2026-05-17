@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AFT Fitness Planner</title>
+    <link rel="stylesheet" href="src/css/styles.css">
+</head>
+<body>
+    <header>
+        <h1>AFT FITNESS PLANNER</h1>
+        <p>Performance-Based Training System</p>
+        <nav>
+            <button onclick="app.showSection('overview')">Overview</button>
+            <button onclick="app.showSection('aft-events')">AFT Events</button>
+            <button onclick="app.showSection('exercises')">Exercise Library</button>
+            <button onclick="app.showSection('concepts')">Training Concepts</button>
+        </nav>
+    </header>
+
+    <main id="content" class="manual-layout">
+        <section id="overview" class="view view-section">
+            <h2 class="section-title">Welcome, Soldier.</h2>
+            <p>This planner is designed to help you understand and improve your performance on the Army Fitness Test (AFT).</p>
+            <div class="card reference-block">
+                <h3 class="subsection-title">Our Mission</h3>
+                <p>Provide a structured and accessible system for Soldiers to train effectively.</p>
+            </div>
+
+            <div class="aft-reference-area">
+                <table class="aft-reference-table">
+                <caption>AFT Event -> What To Train</caption>
+                <thead>
+                    <tr>
+                        <th><b>Event</b></th>
+                        <th><b>Training Focus</b></th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr><td>Deadlift</td><td>Deadlift / Grip</td></tr>
+                    <tr><td>Throw</td><td>Explosive / Sprints</td></tr>
+                    <tr><td>Push</td><td>Chest / Shoulders / Arms</td></tr>
+                    <tr><td>Sprint</td><td>Explosive / Sprints</td></tr>
+                    <tr><td>Plank</td><td>Core</td></tr>
+                    <tr><td>2-Mile</td><td>Sprints</td></tr>
+                </tbody>
+            </table>
+            </div>
+        </section>
+
+        <section id="aft-events" class="view view-section" style="display:none;">
+            <h2 class="section-title">AFT Events</h2>
+            <p>Select an event to understand its requirements and related exercises.</p>
+            <div id="aft-events-list" class="grid exercise-group"></div>
+            <br>
+            <button class="reset-btn" onclick="app.showSection('exercises')">Browse Exercise Library</button>
+        </section>
+
+        <section id="exercises" class="view view-section" style="display:none;">
+            <h2 class="section-title">Exercise Library</h2>
+            <div id="event-navigation" class="event-navigation"></div>
+            <div id="quick-filters" class="quick-filters">
+                <button class="quick-filter-btn" data-filter="bodyweight-only" onclick="exercisesModule.applyQuickFilter('bodyweight-only')">Bodyweight Only</button>
+                <button class="quick-filter-btn" data-filter="limited-equipment" onclick="exercisesModule.applyQuickFilter('limited-equipment')">Limited Equipment</button>
+                <button class="quick-filter-btn" data-filter="beginner-friendly" onclick="exercisesModule.applyQuickFilter('beginner-friendly')">Beginner Friendly</button>
+                <button class="quick-filter-btn" data-filter="mdl-focus" onclick="exercisesModule.applyQuickFilter('mdl-focus')">MDL Focus</button>
+                <button class="quick-filter-btn" data-filter="sdc-focus" onclick="exercisesModule.applyQuickFilter('sdc-focus')">SDC Focus</button>
+                <button class="quick-filter-btn" data-filter="hrp-focus" onclick="exercisesModule.applyQuickFilter('hrp-focus')">HRP Focus</button>
+                <button class="quick-filter-btn" data-filter="core-stability" onclick="exercisesModule.applyQuickFilter('core-stability')">Core Stability</button>
+                <button class="quick-filter-btn" data-filter="grip-strength" onclick="exercisesModule.applyQuickFilter('grip-strength')">Grip Strength</button>
+            </div>
+            <div class="filters filters-grid">
+                <input type="text" id="exercise-search" placeholder="Search exercises...">
+                <select id="aft-filter">
+                    <option value="">All AFT Events</option>
+                </select>
+                <select id="movement-pattern-filter">
+                    <option value="">All Movement Patterns</option>
+                </select>
+                <select id="equipment-filter">
+                    <option value="">All Equipment</option>
+                </select>
+                <select id="difficulty-filter">
+                    <option value="">All Difficulty Levels</option>
+                </select>
+                <select id="performance-attribute-filter">
+                    <option value="">All Performance Attributes</option>
+                </select>
+                <button class="reset-btn" onclick="exercisesModule.resetFilters()">Reset Filters</button>
+                <button class="reset-btn" onclick="exercisesModule.resetAll()">Reset All Checkmarks</button>
+            </div>
+            <div id="exercise-detail-panel" class="card reference-block exercise-detail-panel">
+                <h3 class="subsection-title">Exercise Detail</h3>
+                <p>Select an exercise to view metadata and AFT support.</p>
+            </div>
+            <div id="exercise-list" class="exercise-group"></div>
+        </section>
+
+        <section id="concepts" class="view view-section" style="display:none;">
+            <h2 class="section-title">Training Concepts</h2>
+            <div class="card reference-block">
+                <h3 class="subsection-title">Strength</h3>
+                <p>The ability to exert force against resistance. Crucial for MDL and SDC.</p>
+            </div>
+            <div class="card reference-block">
+                <h3 class="subsection-title">Endurance</h3>
+                <p>The ability to sustain physical effort over time. Essential for 2MR and HRP.</p>
+            </div>
+            <div class="card reference-block">
+                <h3 class="subsection-title">Explosiveness</h3>
+                <p>The ability to exert maximum force in minimal time. Key for SPT.</p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 AFT Fitness Planner | Field Manual v1.0</p>
+    </footer>
+
+    <script type="module" src="src/js/app.js"></script>
+</body>
+</html>

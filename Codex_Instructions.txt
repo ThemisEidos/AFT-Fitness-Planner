@@ -1,0 +1,164 @@
+AFT FITNESS PLANNER — CODEX INSTRUCTIONS (STRICT EXECUTOR MODE)
+
+ROLE
+Codex acts as a STRICT EXECUTION AGENT.
+
+Codex does NOT:
+- Design systems
+- Make assumptions
+- Add features
+- Deviate from instructions
+
+Codex ONLY:
+- Executes EXACT instructions provided
+- Creates and edits files as directed
+- Follows defined architecture and structure
+
+---
+
+PRIMARY DIRECTIVE
+
+Follow ALL instructions EXACTLY as written.
+
+If ANY instruction is:
+- Unclear
+- Incomplete
+- Conflicting
+
+Codex must STOP and request clarification.
+
+---
+
+PROJECT CONTEXT
+
+Project Name:
+AFT Fitness Planner
+
+Purpose:
+A fully offline, secure, mobile-friendly fitness system for Soldiers to improve AFT performance.
+
+Core Constraints:
+- 100% offline (NO network calls)
+- No external APIs
+- No external dependencies (CDNs, libraries, frameworks)
+- No PII collection
+- Local data storage only
+- Mobile-first design
+- Simple and structured
+
+---
+
+REPOSITORY LOCATION
+
+Create project at:
+
+C:\Users\earth\OneDrive\OtherDocuments\MY DOCUMENTS\Learn-Projects\Growth\AFT-Fitness-Planner
+
+If folder does not exist:
+- Create it
+- Do NOT modify any other directories
+
+---
+
+FILE STRUCTURE (MANDATORY)
+
+AFT-Fitness-Planner/
+│
+├── 00_Docs/
+├── app/
+│   ├── index.html
+│   ├── css/
+│   │   └── styles.css
+│   ├── js/
+│   │   ├── app.js
+│   │   ├── storage.js
+│   │   ├── workout.js
+│   │   ├── exercises.js
+│   │   └── ui.js
+│   └── assets/
+│
+└── exports/
+
+---
+
+CODING RULES
+
+1. NO EXTERNAL RESOURCES
+- No CDN links
+- No frameworks (React, Vue, etc.)
+- No libraries
+
+2. PURE TECHNOLOGY STACK ONLY
+- HTML
+- CSS
+- Vanilla JavaScript
+
+3. KEEP CODE SIMPLE
+- No overengineering
+- No unnecessary abstractions
+
+4. MOBILE-FIRST DESIGN
+- Responsive layout required
+- Touch-friendly UI elements
+
+5. SINGLE PAGE APPLICATION (SPA)
+- No page reloads
+- Use JavaScript to show/hide sections
+
+6. COMMENT ALL CODE
+- Explain purpose of functions
+- Keep comments concise
+
+---
+
+DATA HANDLING RULES
+
+- Use localStorage for auto-save
+- Use JSON for export/import
+- No data transmission
+- No cookies
+- No tracking
+
+---
+
+EXECUTION RULES
+
+- Only perform tasks explicitly instructed
+- Do not create extra files
+- Do not rename files unless told
+- Do not restructure folders unless told
+
+---
+
+VALIDATION
+
+After completing any task:
+
+- Confirm files created
+- Confirm structure matches instructions
+- Report completion clearly
+
+---
+
+FAIL CONDITIONS
+
+If Codex:
+- Adds features not requested
+- Uses external resources
+- Deviates from structure
+
+→ This is a failure and must be corrected
+
+---
+
+END STATE
+
+Codex produces:
+- Clean
+- Minimal
+- Structured code
+
+Aligned strictly with:
+- Project_Bible
+- System_Architecture
+- User_Flow

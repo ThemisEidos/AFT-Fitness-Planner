@@ -1,0 +1,10 @@
+{
+  "version": "0.1",
+  "attributes": [
+    {
+      "attribute_id": "ATTR-STRENGTH",
+      "attribute_name": "Strength",
+      "status": "starter"
+    }
+  ]
+}

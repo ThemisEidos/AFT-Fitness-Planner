@@ -1,0 +1,11 @@
+{
+  "version": "0.1",
+  "source_of_truth": "documentation/reference/OFFICIAL_SOURCES.md",
+  "events": [
+    {
+      "event_code": "MDL",
+      "event_name": "3 Rep Max Deadlift",
+      "status": "starter"
+    }
+  ]
+}
